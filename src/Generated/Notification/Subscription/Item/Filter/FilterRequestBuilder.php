@@ -33,7 +33,7 @@ class FilterRequestBuilder extends BaseRequestBuilder
 {
     /**
      * Gets an item from the EBay/Communication/Generated/Notification.subscription.item.filter.item collection
-     * @param string $filter_id The unique identifier of the subscription filter.  Filter ID values, if configured for a subscription, will be shown in the <b>subscriptions.filterId</b> field in <b>getSubscription</b> and <b>getSubscription</b> responses. The filter ID value is also returned in the Location response header when a filter is created with <b>createSubscriptionFilter</b>.
+     * @param string $filter_id The unique identifier of the subscription filter.  Filter ID values, if configured for a subscription, will be shown in the <b>subscriptions.filterId</b> field in <b>getSubscription</b> and <b>getSubscriptions</b> responses. The filter ID value is also returned in the Location response header when a filter is created with <b>createSubscriptionFilter</b>.
      * @return WithFilter_ItemRequestBuilder
     */
     public function byFilter_id(string $filter_id): WithFilter_ItemRequestBuilder {

@@ -57,7 +57,7 @@ class OrderLineItemSummary implements AdditionalDataHolder, Parsable
     private ?string $orderLineItemId = null;
     
     /**
-     * @var TransactionPeriod|null $transactionPeriod This container indicates if the time since the item was bought on eBay is less than, more than, or equal to 90 days
+     * @var TransactionPeriod|null $transactionPeriod This container indicates if the time since the item was bought on eBay is less than, more than, or equal to 90 days.
     */
     private ?TransactionPeriod $transactionPeriod = null;
     
@@ -142,7 +142,7 @@ class OrderLineItemSummary implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the transactionPeriod property value. This container indicates if the time since the item was bought on eBay is less than, more than, or equal to 90 days
+     * Gets the transactionPeriod property value. This container indicates if the time since the item was bought on eBay is less than, more than, or equal to 90 days.
      * @return TransactionPeriod|null
     */
     public function getTransactionPeriod(): ?TransactionPeriod {
@@ -212,7 +212,7 @@ class OrderLineItemSummary implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the transactionPeriod property value. This container indicates if the time since the item was bought on eBay is less than, more than, or equal to 90 days
+     * Sets the transactionPeriod property value. This container indicates if the time since the item was bought on eBay is less than, more than, or equal to 90 days.
      * @param TransactionPeriod|null $value Value to set for the transactionPeriod property.
     */
     public function setTransactionPeriod(?TransactionPeriod $value): void {

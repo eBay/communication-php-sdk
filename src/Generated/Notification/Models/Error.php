@@ -54,7 +54,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     private ?string $escapedMessage = null;
     
     /**
-     * @var array<string>|null $inputRefIds An array of request elements most closely associated to the error.
+     * @var array<string>|null $inputRefIds An array of request elements most closely associated with the error.
     */
     private ?array $inputRefIds = null;
     
@@ -64,12 +64,12 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     private ?string $longMessage = null;
     
     /**
-     * @var array<string>|null $outputRefIds An array of request elements most closely associated to the error.
+     * @var array<string>|null $outputRefIds An array of request elements most closely associated with the error.
     */
     private ?array $outputRefIds = null;
     
     /**
-     * @var array<ErrorParameter>|null $parameters An array of name/value pairs that describe details the error condition. These are useful when multiple errors are returned.
+     * @var array<ErrorParameter>|null $parameters An array of name/value pairs that describe details of the error condition. These are useful when multiple errors are returned.
     */
     private ?array $parameters = null;
     
@@ -168,7 +168,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the inputRefIds property value. An array of request elements most closely associated to the error.
+     * Gets the inputRefIds property value. An array of request elements most closely associated with the error.
      * @return array<string>|null
     */
     public function getInputRefIds(): ?array {
@@ -184,7 +184,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the outputRefIds property value. An array of request elements most closely associated to the error.
+     * Gets the outputRefIds property value. An array of request elements most closely associated with the error.
      * @return array<string>|null
     */
     public function getOutputRefIds(): ?array {
@@ -192,7 +192,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the parameters property value. An array of name/value pairs that describe details the error condition. These are useful when multiple errors are returned.
+     * Gets the parameters property value. An array of name/value pairs that describe details of the error condition. These are useful when multiple errors are returned.
      * @return array<ErrorParameter>|null
     */
     public function getParameters(): ?array {
@@ -265,7 +265,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the inputRefIds property value. An array of request elements most closely associated to the error.
+     * Sets the inputRefIds property value. An array of request elements most closely associated with the error.
      * @param array<string>|null $value Value to set for the inputRefIds property.
     */
     public function setInputRefIds(?array $value): void {
@@ -289,7 +289,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the outputRefIds property value. An array of request elements most closely associated to the error.
+     * Sets the outputRefIds property value. An array of request elements most closely associated with the error.
      * @param array<string>|null $value Value to set for the outputRefIds property.
     */
     public function setOutputRefIds(?array $value): void {
@@ -297,7 +297,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the parameters property value. An array of name/value pairs that describe details the error condition. These are useful when multiple errors are returned.
+     * Sets the parameters property value. An array of name/value pairs that describe details of the error condition. These are useful when multiple errors are returned.
      * @param array<ErrorParameter>|null $value Value to set for the parameters property.
     */
     public function setParameters(?array $value): void {

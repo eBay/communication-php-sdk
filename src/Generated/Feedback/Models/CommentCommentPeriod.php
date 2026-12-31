@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type provides fields that descrbes timing associated with the comment.
+ * This type provides fields that describe timing associated with the comment.
 */
 class CommentCommentPeriod implements AdditionalDataHolder, Parsable 
 {

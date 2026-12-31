@@ -32,7 +32,7 @@ class MessageDetail implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $createdDate The date,  in ISO 8601 format, the message was received.
+     * @var string|null $createdDate The date, in ISO 8601 format, on which the message was received.
     */
     private ?string $createdDate = null;
     
@@ -96,7 +96,7 @@ class MessageDetail implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the createdDate property value. The date,  in ISO 8601 format, the message was received.
+     * Gets the createdDate property value. The date, in ISO 8601 format, on which the message was received.
      * @return string|null
     */
     public function getCreatedDate(): ?string {
@@ -202,7 +202,7 @@ class MessageDetail implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the createdDate property value. The date,  in ISO 8601 format, the message was received.
+     * Sets the createdDate property value. The date, in ISO 8601 format, on which the message was received.
      * @param string|null $value Value to set for the createdDate property.
     */
     public function setCreatedDate(?string $value): void {
