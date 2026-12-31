@@ -37,7 +37,7 @@ class AwaitingFeedbackResponse implements AdditionalDataHolder, Parsable
     private ?ItemsAwaitingFeedbackCount $itemsAwaitingFeedbackCount = null;
     
     /**
-     * @var array<AwaitingFeedback>|null $lineItems This array contains the details for each line item awaiting feedback. An empty array is returned if no line items are awaiting feedback or that match the filter criteria.
+     * @var array<AwaitingFeedback>|null $lineItems This array contains the details for each line item awaiting feedback. An empty array is returned if no line items are awaiting feedback or none match the filter criteria.
     */
     private ?array $lineItems = null;
     
@@ -92,7 +92,7 @@ class AwaitingFeedbackResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the lineItems property value. This array contains the details for each line item awaiting feedback. An empty array is returned if no line items are awaiting feedback or that match the filter criteria.
+     * Gets the lineItems property value. This array contains the details for each line item awaiting feedback. An empty array is returned if no line items are awaiting feedback or none match the filter criteria.
      * @return array<AwaitingFeedback>|null
     */
     public function getLineItems(): ?array {
@@ -135,7 +135,7 @@ class AwaitingFeedbackResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the lineItems property value. This array contains the details for each line item awaiting feedback. An empty array is returned if no line items are awaiting feedback or that match the filter criteria.
+     * Sets the lineItems property value. This array contains the details for each line item awaiting feedback. An empty array is returned if no line items are awaiting feedback or none match the filter criteria.
      * @param array<AwaitingFeedback>|null $value Value to set for the lineItems property.
     */
     public function setLineItems(?array $value): void {

@@ -32,7 +32,7 @@ class FeedbackDetail implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var bool|null $automatedFeedback If the returned value is <code>true</code>, feedback was generated and added automatically by eBay. If a seller has a feedback score 10 or less, eBay automatically leaves feedback. The buyer can choose to override the eBay feedback and leave feedback of their own. <br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>Detailed Seller Ratings (DSRs) are not provided by eBay, only a predefined comment and a positive rating.</span></p>
+     * @var bool|null $automatedFeedback If the returned value is <code>true</code>, feedback was generated and added automatically by eBay. If a seller has a feedback score of 10 or less, eBay automatically leaves feedback. The buyer can choose to override the eBay feedback and leave feedback of their own. <br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>Detailed Seller Ratings (DSRs) are not provided by eBay, only a predefined comment and a positive rating.</span></p>
     */
     private ?bool $automatedFeedback = null;
     
@@ -67,7 +67,7 @@ class FeedbackDetail implements AdditionalDataHolder, Parsable
     private ?string $feedbackId = null;
     
     /**
-     * @var array<FeedbackRating>|null $feedbackRatings This array contains a list of ratings attached to feedback.<br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>This array only applies to buyers feedback for sellers (sellers can only give positive feedback to buyers).</span></p>
+     * @var array<FeedbackRating>|null $feedbackRatings This array contains a list of ratings attached to feedback.<br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>This array only applies to buyers' feedback for sellers (sellers can only give positive feedback to buyers).</span></p>
     */
     private ?array $feedbackRatings = null;
     
@@ -146,7 +146,7 @@ class FeedbackDetail implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the automatedFeedback property value. If the returned value is <code>true</code>, feedback was generated and added automatically by eBay. If a seller has a feedback score 10 or less, eBay automatically leaves feedback. The buyer can choose to override the eBay feedback and leave feedback of their own. <br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>Detailed Seller Ratings (DSRs) are not provided by eBay, only a predefined comment and a positive rating.</span></p>
+     * Gets the automatedFeedback property value. If the returned value is <code>true</code>, feedback was generated and added automatically by eBay. If a seller has a feedback score of 10 or less, eBay automatically leaves feedback. The buyer can choose to override the eBay feedback and leave feedback of their own. <br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>Detailed Seller Ratings (DSRs) are not provided by eBay, only a predefined comment and a positive rating.</span></p>
      * @return bool|null
     */
     public function getAutomatedFeedback(): ?bool {
@@ -202,7 +202,7 @@ class FeedbackDetail implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the feedbackRatings property value. This array contains a list of ratings attached to feedback.<br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>This array only applies to buyers feedback for sellers (sellers can only give positive feedback to buyers).</span></p>
+     * Gets the feedbackRatings property value. This array contains a list of ratings attached to feedback.<br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>This array only applies to buyers' feedback for sellers (sellers can only give positive feedback to buyers).</span></p>
      * @return array<FeedbackRating>|null
     */
     public function getFeedbackRatings(): ?array {
@@ -352,7 +352,7 @@ class FeedbackDetail implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the automatedFeedback property value. If the returned value is <code>true</code>, feedback was generated and added automatically by eBay. If a seller has a feedback score 10 or less, eBay automatically leaves feedback. The buyer can choose to override the eBay feedback and leave feedback of their own. <br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>Detailed Seller Ratings (DSRs) are not provided by eBay, only a predefined comment and a positive rating.</span></p>
+     * Sets the automatedFeedback property value. If the returned value is <code>true</code>, feedback was generated and added automatically by eBay. If a seller has a feedback score of 10 or less, eBay automatically leaves feedback. The buyer can choose to override the eBay feedback and leave feedback of their own. <br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>Detailed Seller Ratings (DSRs) are not provided by eBay, only a predefined comment and a positive rating.</span></p>
      * @param bool|null $value Value to set for the automatedFeedback property.
     */
     public function setAutomatedFeedback(?bool $value): void {
@@ -408,7 +408,7 @@ class FeedbackDetail implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the feedbackRatings property value. This array contains a list of ratings attached to feedback.<br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>This array only applies to buyers feedback for sellers (sellers can only give positive feedback to buyers).</span></p>
+     * Sets the feedbackRatings property value. This array contains a list of ratings attached to feedback.<br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>This array only applies to buyers' feedback for sellers (sellers can only give positive feedback to buyers).</span></p>
      * @param array<FeedbackRating>|null $value Value to set for the feedbackRatings property.
     */
     public function setFeedbackRatings(?array $value): void {

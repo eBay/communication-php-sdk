@@ -110,7 +110,7 @@ class WithSubscription_ItemRequestBuilder extends BaseRequestBuilder
     }
 
     /**
-     * This method allows applications to update a subscription. Subscriptions allow applications to express interest in notifications and keep receiving the information relevant to their business.<br><br><span class="tablenote"><b>Note:</b> This call returns an error if an application is not authorized to subscribe to a topic.</span><br><br>You can pause and restart a subscription. See the <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-disablesubscription">disableSubscription</a> and <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-enablesubscription">enableSubscription</a>methods.
+     * This method allows applications to update a subscription. Subscriptions allow applications to express interest in notifications and keep receiving the information relevant to their business.<br><br><span class="tablenote"><b>Note:</b> This call returns an error if an application is not authorized to subscribe to a topic.</span><br><br>You can pause and restart a subscription. See the <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-disablesubscription">disableSubscription</a> and <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-enablesubscription">enableSubscription</a> methods.
      * @param UpdateSubscriptionRequest $body The create subscription request.
      * @param WithSubscription_ItemRequestBuilderPutRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return Promise<void|null>
@@ -164,7 +164,7 @@ class WithSubscription_ItemRequestBuilder extends BaseRequestBuilder
     }
 
     /**
-     * This method allows applications to update a subscription. Subscriptions allow applications to express interest in notifications and keep receiving the information relevant to their business.<br><br><span class="tablenote"><b>Note:</b> This call returns an error if an application is not authorized to subscribe to a topic.</span><br><br>You can pause and restart a subscription. See the <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-disablesubscription">disableSubscription</a> and <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-enablesubscription">enableSubscription</a>methods.
+     * This method allows applications to update a subscription. Subscriptions allow applications to express interest in notifications and keep receiving the information relevant to their business.<br><br><span class="tablenote"><b>Note:</b> This call returns an error if an application is not authorized to subscribe to a topic.</span><br><br>You can pause and restart a subscription. See the <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-disablesubscription">disableSubscription</a> and <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-enablesubscription">enableSubscription</a> methods.
      * @param UpdateSubscriptionRequest $body The create subscription request.
      * @param WithSubscription_ItemRequestBuilderPutRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return RequestInformation

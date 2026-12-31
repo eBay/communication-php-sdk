@@ -32,7 +32,7 @@ class FeedbackRatingValueDistribution implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var int|null $count An integer representing the number of occurrences for a specific feedback rating <strong>value</strong>. For example, for the <code>POSITIVE</code> <strong>value</strong>, a <code>3</code> returned as the <strong>count</strong> represents three positive ratings were returned.
+     * @var int|null $count An integer representing the number of occurrences for a specific feedback rating <strong>value</strong>. For example, for the <code>POSITIVE</code> <strong>value</strong>, a <code>3</code> returned as the <strong>count</strong> indicates that three positive ratings were returned.
     */
     private ?int $count = null;
     
@@ -66,7 +66,7 @@ class FeedbackRatingValueDistribution implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the count property value. An integer representing the number of occurrences for a specific feedback rating <strong>value</strong>. For example, for the <code>POSITIVE</code> <strong>value</strong>, a <code>3</code> returned as the <strong>count</strong> represents three positive ratings were returned.
+     * Gets the count property value. An integer representing the number of occurrences for a specific feedback rating <strong>value</strong>. For example, for the <code>POSITIVE</code> <strong>value</strong>, a <code>3</code> returned as the <strong>count</strong> indicates that three positive ratings were returned.
      * @return int|null
     */
     public function getCount(): ?int {
@@ -112,7 +112,7 @@ class FeedbackRatingValueDistribution implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the count property value. An integer representing the number of occurrences for a specific feedback rating <strong>value</strong>. For example, for the <code>POSITIVE</code> <strong>value</strong>, a <code>3</code> returned as the <strong>count</strong> represents three positive ratings were returned.
+     * Sets the count property value. An integer representing the number of occurrences for a specific feedback rating <strong>value</strong>. For example, for the <code>POSITIVE</code> <strong>value</strong>, a <code>3</code> returned as the <strong>count</strong> indicates that three positive ratings were returned.
      * @param int|null $value Value to set for the count property.
     */
     public function setCount(?int $value): void {
